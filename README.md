@@ -1,17 +1,10 @@
-# space
+# Space Explorer App
 
-A new Flutter project.
+A Flutter app for exploring the solar system. Browse the Sun and the planets, then open a details screen for each one with info, its distance from the Sun, and an interactive 3D model.
 
-## Getting Started
+Built as part of the Route Academy Mobile Development diploma.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Built with
+- Flutter & Dart
+- flutter_3d_controller
+- setState for state management
